@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en" translate="no">
 <head>
@@ -281,6 +282,10 @@ padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: 
 .status { font-size: 17px; font-weight: bold; margin: 10px 0 14px; letter-spacing: 1px; }
 .status.available { color: #39d353; text-shadow: 0 0 8px rgba(57,211,83,0.35); }
 .status.sold { color: #ff4d4d; text-shadow: 0 0 8px rgba(255,77,77,0.35); }
+
+/* Borde de la base informativa según el estado de cada obra */
+.artwork:has(.status.available) .artwork-info { border: 1px solid #39d353; }
+.artwork:has(.status.sold) .artwork-info { border: 1px solid #ff4d4d; }
 
 .price-area {
 border-top: 1px solid rgba(32,213,197,0.45); margin-top: 5px; padding-top: 18px;
